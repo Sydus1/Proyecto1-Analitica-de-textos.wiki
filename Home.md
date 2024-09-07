@@ -4,5 +4,5 @@ A continuación se realiza la lista de los respectivos resultados correspondient
 
 Entregables:
 - [Notebook del tratamiento de datos](https://colab.research.google.com/drive/14Wm0KigEllDL0T4MfXyStbpJ_mJXELNN?usp=sharing)
-- [Documento Proyecto 1 - Etapa 1.pdf](https://github.com/user-attachments/files/16919958/Documento.Proyecto.1.-.Etapa.1.pdf)
+- [Documento Proyecto 1 - Etapa 1.pdf](https://github.com/user-attachments/files/16920044/Documento.Proyecto.1.-.Etapa.1.pdf)
 - Datos de prueba tratados: [particion_prueba_estudiantes.csv](https://github.com/user-attachments/files/16900018/particion_prueba_estudiantes.csv)
