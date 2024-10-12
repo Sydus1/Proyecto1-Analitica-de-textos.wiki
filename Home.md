@@ -8,5 +8,5 @@ Entregables Etapa 1:
 - Datos de prueba tratados: [particion_prueba_estudiantes.csv](https://github.com/user-attachments/files/16920077/particion_prueba_estudiantes.csv)
 
 Entregables Etapa 2:
-- 
+- [Notebook de la etapa 1 y 2](https://colab.research.google.com/drive/14Wm0KigEllDL0T4MfXyStbpJ_mJXELNN?usp=sharing)
 - 
