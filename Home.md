@@ -10,4 +10,4 @@ Entregables Etapa 1:
 Entregables Etapa 2:
 - [Notebook de la etapa 1 y 2](https://colab.research.google.com/drive/14Wm0KigEllDL0T4MfXyStbpJ_mJXELNN?usp=sharing)
 - En el código del repositorio se encuentra la implementación de las demás secciones (API y Pagina Web).
-- [Documento Proyecto 1 - Etapa 2.pdf]()
+- [Documento Proyecto 1 - Etapa 2.pdf](https://github.com/user-attachments/files/17352561/Documento.Proyecto.1.-.Etapa.2.pdf)
